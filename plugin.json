@@ -1,0 +1,17 @@
+{
+  "name": "pro-ats-resume-impact-rewriter",
+  "displayName": "Rewriting Resumes for ATS Parsing and Quantified Impact Bullets (Viết lại CV vượt qua hệ thống ATS với gạch đầu dòng định lượng tác động)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-ats-resume-impact-rewriter",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Rewriting Resumes for ATS Parsing and Quantified Impact Bullets | Viết lại CV vượt qua hệ thống ATS với gạch đầu dòng định lượng tác động - Tối ưu hóa CV để vượt qua bộ lọc ATS chuẩn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-ats-resume-impact-rewriter (Viết lại CV vượt qua hệ thống ATS với gạch đầu dòng định lượng tác động) to my current task",
+    "Validate inputs and checklist for pro-ats-resume-impact-rewriter"
+  ]
+}
